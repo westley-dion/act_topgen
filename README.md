@@ -1,5 +1,7 @@
 # ACT & ContainerLab Topology Generation
 
+> **Origin:** based on [emilarista/act_topgen](https://github.com/emilarista/act_topgen), originally written by Emil at Arista Networks. I extended it with AVD 5.x/6.x support, cEOS interface mapping and an inventory-conversion script. Original commit history is preserved.
+
 This Ansible role generates topology files for both **Arista Cloud Test (ACT)** and **ContainerLab (clab)** from AVD structured config files.
 
 It reads the `ethernet_interfaces` from each device's structured config, extracts peer connection data, and builds the topology link definitions automatically. Supports both AVD 5.x (top-level peer fields) and AVD 6.x (`metadata` sub-key) structured config formats.
